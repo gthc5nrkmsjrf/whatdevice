@@ -1,0 +1,28 @@
+<html>
+<head>
+    <title>My Web Page</title>
+</head>
+<body>  
+
+    <h1>Welcome to My Web Page</h1>
+    <p>This is a simple HTML page.</p>
+
+    <button onclick="BrowserDetect()">OS</button>
+
+    <p id="deviceDisplay">Device info will appear here.</p>
+
+    <script>
+    function BrowserDetect() {
+        const deviceInfo = {
+            userAgent: navigator.userAgent,
+            platform: navigator.platform
+        };
+
+        document.getElementById("deviceDisplay").innerHTML =
+            "Platform: " + deviceInfo.platform + "<br>" +
+            "Browser Info: " + deviceInfo.userAgent;
+    }
+    </script>
+
+</body>
+</html>
